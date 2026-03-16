@@ -1,0 +1,71 @@
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:url("https://www.teknofilo.com/wp-content/uploads/2021/06/Netflix-1280x720.jpg") no-repeat center center/cover;
+height:100vh;
+}
+
+.overlay{
+background:rgba(17, 0, 116, 0.418);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.login-box{
+background:rgb(0, 0, 0);
+padding:40px;
+width:350px;
+border-radius:5px;
+color:white;
+}
+
+.login-box h1{
+margin-bottom:20px;
+text-align:center;
+}
+
+.login-box input{
+width:100%;
+box-sizing:border-box;
+padding:12px;
+margin-bottom:15px;
+border:none;
+border-radius:3px;
+background:white;
+color:black;
+}
+
+.login-box button{
+width:100%;
+padding:12px;
+background:rgb(17, 0, 116);
+border:none;
+color:white;
+font-size:16px;
+cursor:pointer;
+border-radius:3px;
+}
+
+.login-box button:hover{
+background:#000ba1;
+}
+
+.extras{
+display:flex;
+justify-content:space-between;
+font-size:13px;
+margin-top:10px;
+}
+
+.extras a{
+color:#b3b3b3;
+text-decoration:none;
+}
+
+#mensaje{
+margin-top:10px;
+font-size:14px;
+text-align:center;
+}

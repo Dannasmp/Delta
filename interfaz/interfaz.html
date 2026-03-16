@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DELTA FILMS</title>
+
+<link rel="stylesheet" href="./interfaz.css">
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">DELTA FILMS</div>
+
+<nav>
+<a href="#">Inicio</a>
+<a href="../analisis_puntaje/analisis.html">Analisis Puntaje</a>
+<a href="../calificaciones_films/calificaciones.html">Calificaciones films</a>
+<a href="../Interfaz_pedida/index.html">Recomendacion films</a>
+<a href="../recomendar_productos/productos.html">Recomendar productos</a>
+</nav>
+
+<input type="text" id="search" placeholder="Buscar películas...">
+
+</header>
+
+
+<section class="hero">
+
+<h2>Explora nuevas películas</h2>
+<p>Descubre acción, ciencia ficción, drama y más.</p>
+
+</section>
+
+
+<section>
+
+<h2 class="titulo">Películas</h2>
+
+<div id="movies-container"></div>
+
+</section>
+
+
+<div id="trailer-modal">
+
+<span id="close">✖</span>
+
+<iframe
+id="trailer-video"
+frameborder="0"
+allow="autoplay; encrypted-media"
+allowfullscreen>
+</iframe>
+
+</div>
+
+<script src="./interfaz.js"></script>
+
+</body>
+</html>

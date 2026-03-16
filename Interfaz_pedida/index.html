@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Delta Recomendación Films</title>
+<link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h2>Delta Recomendación films 🎬</h2>
+
+<input type="text" id="nombre" placeholder="Escribe tu nombre">
+
+<br>
+
+<select id="genero">
+
+<option value="">Selecciona tu preferencia</option>
+
+
+<option value="accion">Películas de Acción</option>
+<option value="comedia">Películas de Comedia</option>
+<option value="terror">Películas de Terror</option>
+<option value="romance">Películas de Romance</option>
+<option value="fantasia">Películas de Fantasía</option>
+<option value="comedia/terror">Películas Comedia/Terror</option>
+
+<option value="libro_scifi">Libro de Ciencia Ficción</option>
+<option value="libro_terror">Libro de Terror</option>
+<option value="libro_fantasia">Libro de Fantasía</option>
+<option value="libro_amor">Libro de Amor Juvenil</option>
+
+
+<option value="deporte_futbol">Deporte: Fútbol</option>
+
+<option value="series_2000">Series de los 2000</option>
+<option value="series_adolescentes">Series adolescentes</option>
+
+</select>
+
+<br>
+
+<button onclick="recomendar()">Obtener recomendación por Delta Films</button>
+
+<div id="resultado"></div>
+
+</div>
+
+<script src="./script.js"></script>
+
+</body>
+</html>

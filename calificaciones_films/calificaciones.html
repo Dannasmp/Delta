@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Género Favorito</title>
+<link rel="stylesheet" href="./calificaciones.css">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h2>Descubre tu género favorito 🎬</h2>
+
+<input type="text" id="nombre" placeholder="Escribe tu nombre">
+
+<h3>Califica del 1 al 5 cuánto te gustan estos géneros</h3>
+
+<label>Acción</label>
+<input type="number" id="accion" min="1" max="5">
+
+<label>Comedia</label>
+<input type="number" id="comedia" min="1" max="5">
+
+<label>Terror</label>
+<input type="number" id="terror" min="1" max="5">
+
+<label>Romance</label>
+<input type="number" id="romance" min="1" max="5">
+
+<label>Fantasía</label>
+<input type="number" id="fantasia" min="1" max="5">
+
+<br><br>
+
+<button onclick="analizar()">Descubrir género favorito</button>
+
+<div id="resultado"></div>
+
+</div>
+
+<script src="./calificaciones.js"></script>
+
+</body>
+</html>

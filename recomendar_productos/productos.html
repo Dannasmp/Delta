@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Recomendador de Productos</title>
+<link rel="stylesheet" href="./productos.css">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+<h2>Sistema de recomendación de productos 🛒</h2>
+
+<label>Ingresa el producto que compraste</label>
+
+<select id="producto">
+
+<option value="">Seleccionar producto</option>
+
+<option value="celular">Celular</option>
+<option value="portatil">Portátil</option>
+<option value="televisor">Televisor</option>
+<option value="libro">Libro</option>
+<option value="consola">Consola</option>
+
+</select>
+
+<br><br>
+
+<button onclick="recomendar()">Ver recomendación</button>
+
+<div id="resultado"></div>
+
+</div>
+
+<script src="./productos.js"></script>
+
+</body>
+</html>
